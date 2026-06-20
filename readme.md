@@ -885,6 +885,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [Netiquette](https://objective-see.com/products/netiquette.html) - A network monitor. ![Free][free]
 - [OverSight](https://objective-see.com/products/oversight.html) - Monitors a mac's mic and webcam. ![Free][free]
 - [Oblivion](https://github.com/bepass-org/oblivion-desktop) - Free Internet Access allows crossing over internet restrictions. ![Open Source][oss]
+- [Painless Belt](https://github.com/shshemi/painless-belt) - Runs any command inside a macOS Seatbelt sandbox. ![Free][free] ![Open Source][oss]
 - [ProtonVPN](https://protonvpn.com/) - High-speed Swiss VPN that safeguards your privacy. ![Dollar][mon]
 - [Pritunl](https://client.pritunl.com/) - Open Source OpenVPN Client. ![Open Source][oss]
 - [ReiKey](https://objective-see.com/products/reikey.html) - Scan and detect key loggers. ![Free][free]
